@@ -4,10 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Koussay Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+    <!-- CSS file -->
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
-<header>
+<header class="navbar">
     <nav>
         <ul>
             <li><a href="#home">Home</a></li>
@@ -21,93 +28,41 @@
 
 <main>
 
-    <section id="home">
+    <section id="home" class="section">
         <h1>Welcome to My Portfolio</h1>
-        <p>Hello, my name is Koussay Ben Thamer. I am currently a student at GOMYCODE, learning web development.</p>
-
-        <!-- BMW S1000RR VIDEO -->
-        <iframe width="400" height="240"
-        src="https://www.youtube.com/embed/i9nBNM8lNUY"
-        title="BMW S1000RR"
-        frameborder="0"
-        allowfullscreen>
-        </iframe>
+        <p>I am Koussay Ben Thamer, a student at GOMYCODE learning web development.</p>
     </section>
 
-    <section id="about">
+    <section id="about" class="section">
         <h2>About Me</h2>
-        <p>I am currently in a training program at GOMYCODE learning HTML, CSS, and JavaScript.</p>
-
-        <ul>
-            <li>HTML (beginner)</li>
-            <li>CSS (learning)</li>
-            <li>JavaScript (beginner)</li>
-        </ul>
+        <p>I am learning HTML, CSS and JavaScript.</p>
     </section>
 
-    <section id="work">
+    <section id="work" class="section">
         <h2>My Work</h2>
-
-        <ol>
-            <li>Simple Portfolio Website</li>
-            <li>Landing Page</li>
-            <li>Practice Blog</li>
-        </ol>
-
-        <table border="1">
-            <caption>Work Experience</caption>
-            <tr>
-                <th>Year</th>
-                <th>Project</th>
-                <th>Role</th>
-            </tr>
-            <tr>
-                <td>2026</td>
-                <td>GOMYCODE Projects</td>
-                <td>Student</td>
-            </tr>
-        </table>
+        <p>Simple projects during training.</p>
     </section>
 
-    <section id="resume">
+    <section id="resume" class="section">
         <h2>Resume</h2>
-
-        <table border="1">
-            <caption>Education</caption>
-            <tr>
-                <th>Degree</th>
-                <th>Institution</th>
-                <th>Year</th>
-            </tr>
-            <tr>
-                <td>Web Development Training</td>
-                <td>GOMYCODE</td>
-                <td>2026</td>
-            </tr>
-        </table>
+        <p>Student at GOMYCODE - Web Development.</p>
     </section>
 
-    <section id="contact">
+    <section id="contact" class="section">
         <h2>Contact Me</h2>
 
         <form>
-            <label>Name:</label><br>
-            <input type="text" required><br><br>
-
-            <label>Email:</label><br>
-            <input type="email" required><br><br>
-
-            <label>Message:</label><br>
-            <textarea rows="4" cols="40"></textarea><br><br>
-
+            <input type="text" placeholder="Name"><br><br>
+            <input type="email" placeholder="Email"><br><br>
+            <textarea placeholder="Message"></textarea><br><br>
             <input type="submit" value="Send">
         </form>
     </section>
 
 </main>
 
-<footer>
-    <p>&copy; 2026 Koussay Ben Thamer. All rights reserved.</p>
+<footer class="footer">
+    <p>&copy; 2026 Koussay Ben Thamer</p>
 </footer>
 
 </body>
